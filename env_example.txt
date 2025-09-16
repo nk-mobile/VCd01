@@ -1,0 +1,8 @@
+# Telegram Bot Token
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+
+# Ollama (локальная LLM, совместимая с OpenAI API)
+# По умолчанию Ollama слушает на http://localhost:11434
+# API ключ не требуется, но клиент ожидает строку — оставим фиктивное значение
+OLLAMA_API_KEY=ollama
+OLLAMA_BASE_URL=http://localhost:11434/v1
